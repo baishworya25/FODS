@@ -1,0 +1,2 @@
+Python Basics,Available
+Data Science 101,Available
